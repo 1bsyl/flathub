@@ -2,7 +2,7 @@
 <component type="desktop-application">
   <id>io.github._1bsyl.games.Spider</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>LicenseRef-proprietary=https://1bsyl.com</project_license>
+  <project_license>LicenseRef-proprietary=https://1bsyl.com/LICENSE.txt</project_license>
   <name>Spider</name>
   <summary>Spider Solitaire card game</summary>
   <developer id="io.github._1bsyl">
